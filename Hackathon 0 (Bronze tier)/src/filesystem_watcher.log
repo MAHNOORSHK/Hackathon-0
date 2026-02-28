@@ -1,0 +1,18 @@
+2026-02-28 08:03:15,501 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-28 08:03:15,501 - FileSystemWatcher - INFO - Watching folder: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\Inbox
+2026-02-28 08:03:15,502 - FileSystemWatcher - INFO - Watching inbox: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\Inbox
+2026-02-28 08:03:15,502 - FileSystemWatcher - INFO - Storing actions in: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\Needs_Action
+2026-02-28 08:03:15,503 - FileSystemWatcher - INFO - File watcher started. Press Ctrl+C to stop.
+2026-02-28 08:06:14,051 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-28 08:06:14,052 - FileSystemWatcher - INFO - Watching folder: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\Inbox
+2026-02-28 08:06:14,053 - FileSystemWatcher - INFO - Watching inbox: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\Inbox
+2026-02-28 08:06:14,053 - FileSystemWatcher - INFO - Storing actions in: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\Needs_Action
+2026-02-28 08:06:14,055 - FileSystemWatcher - INFO - File watcher started. Press Ctrl+C to stop.
+2026-02-28 08:06:40,354 - FileSystemWatcher - INFO - File watcher stopped
+2026-02-28 08:06:43,323 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-28 08:06:43,323 - FileSystemWatcher - INFO - Watching folder: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\AI_Employee_Vault\Inbox
+2026-02-28 08:06:43,324 - FileSystemWatcher - INFO - Watching inbox: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\AI_Employee_Vault\Inbox
+2026-02-28 08:06:43,324 - FileSystemWatcher - INFO - Storing actions in: D:\Mahnoor\Q4 Agentic AI\Hackathon 0\AI_Employee_Vault\Needs_Action
+2026-02-28 08:06:43,326 - FileSystemWatcher - INFO - File watcher started. Press Ctrl+C to stop.
+2026-02-28 08:18:15,916 - FileSystemWatcher - INFO - New file detected: mytest.md
+2026-02-28 08:47:54,687 - FileSystemWatcher - INFO - New file detected: my personal test.md
